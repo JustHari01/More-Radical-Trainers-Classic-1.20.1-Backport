@@ -19,6 +19,10 @@ The older trainer API requires gender and nature values. Where v1.1 leaves them 
 
 The 1.20.1 trainer API does not read the newer per-trainer AI, battle rules, bag, or battle-format fields. Those settings are omitted; battles use the behavior provided by the installed 1.20.1 trainer mods.
 
+## Test status
+
+The release passes static checks for its archive layout, JSON data, trainer counts, advancement schema, preserved team fields, and icon dimensions. It has not yet been verified in a live Minecraft 1.20.1 runtime and is submitted to CurseForge as an Alpha file.
+
 ## Attribution and license
 
 Upstream: [More Radical Trainers: SV](https://modrinth.com/mod/more-radical-trainers), v1.1 by fyre520, listed as MIT. The original v1.1 archive is included in `upstream/`; this port retains attribution and is released under MIT.
