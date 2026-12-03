@@ -1,0 +1,187 @@
+{
+  "name": "Leader Candice",
+  "identity": "Leader Candice",
+  "team": [
+    {
+      "species": "cobblemon:abomasnow",
+      "level": 62,
+      "ability": "snowwarning",
+      "evs": {
+        "hp": 248,
+        "atk": 0,
+        "def": 0,
+        "spa": 8,
+        "spd": 252,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "auroraveil",
+        "blizzard",
+        "earthpower",
+        "gigadrain"
+      ],
+      "heldItem": "cobblemon:icy_rock",
+      "nature": "cobblemon:modest",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:cloyster",
+      "level": 66,
+      "ability": "skilllink",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "iciclespear",
+        "rockblast",
+        "iceshard",
+        "shellsmash"
+      ],
+      "heldItem": "cobblemon:white_herb",
+      "nature": "cobblemon:adamant",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:froslass",
+      "level": 63,
+      "ability": "cursedbody",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "tripleaxel",
+        "poltergeist",
+        "taunt",
+        "spikes"
+      ],
+      "heldItem": "cobblemon:heavy_duty_boots",
+      "nature": "cobblemon:jolly",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:mamoswine",
+      "level": 63,
+      "ability": "thickfat",
+      "evs": {
+        "hp": 208,
+        "atk": 220,
+        "def": 64,
+        "spa": 0,
+        "spd": 0,
+        "spe": 16
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "earthquake",
+        "iceshard",
+        "smackdown",
+        "stealthrock"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "nature": "cobblemon:adamant",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:glaceon",
+      "level": 63,
+      "ability": "icebody",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "icebeam",
+        "freezedry",
+        "shadowball",
+        "waterpulse"
+      ],
+      "heldItem": "cobblemon:choice_specs",
+      "nature": "cobblemon:modest",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:weavile",
+      "level": 66,
+      "ability": "pressure",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "tripleaxel",
+        "knockoff",
+        "lowkick",
+        "iceshard"
+      ],
+      "heldItem": "cobblemon:heavy_duty_boots",
+      "nature": "cobblemon:jolly",
+      "gender": "FEMALE"
+    }
+  ],
+  "displayName": "Leader Candice"
+}

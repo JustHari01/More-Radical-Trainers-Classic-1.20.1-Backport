@@ -1,0 +1,33 @@
+{
+  "parent": "rctmod:trainers/defeat_sinnohleader_maylene",
+  "display": {
+    "title": {
+      "text": "Fen Badge"
+    },
+    "description": {
+      "text": "Defeat Leader Crasher Wake"
+    },
+    "icon": {
+      "item": "cobblemon:poke_ball"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "first_defeat": {
+      "conditions": {
+        "trainer_ids": [
+          "sinnohleader_crasherwake"
+        ]
+      },
+      "trigger": "rctmod:defeat_count"
+    }
+  },
+  "requirements": [
+    [
+      "first_defeat"
+    ]
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "name": "Leader Gardenia",
+  "identity": "Leader Gardenia",
+  "team": [
+    {
+      "species": "cobblemon:torterra",
+      "level": 36,
+      "ability": "overgrow",
+      "evs": {
+        "hp": 100,
+        "atk": 4,
+        "def": 40,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "curse",
+        "earthquake",
+        "woodhammer",
+        "rockslide"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:cherrim",
+      "level": 32,
+      "ability": "flowergift",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 4,
+        "spa": 100,
+        "spd": 0,
+        "spe": 30
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "solarbeam",
+        "weatherball",
+        "dazzlinggleam",
+        "sunnyday"
+      ],
+      "heldItem": "cobblemon:heat_rock",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:roserade",
+      "level": 33,
+      "ability": "poisonpoint",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 4,
+        "spa": 60,
+        "spd": 0,
+        "spe": 100
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "leafstorm",
+        "sludgebomb",
+        "shadowball",
+        "synthesis"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:meowscarada",
+      "level": 33,
+      "ability": "protean",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 40
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "flowertrick",
+        "knockoff",
+        "uturn",
+        "tripleaxel"
+      ],
+      "heldItem": "cobblemon:expert_belt",
+      "nature": "cobblemon:jolly",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:trevenant",
+      "level": 33,
+      "ability": "harvest",
+      "evs": {
+        "hp": 100,
+        "atk": 4,
+        "def": 0,
+        "spa": 0,
+        "spd": 60,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "shadowclaw",
+        "woodhammer",
+        "earthquake",
+        "hornleech"
+      ],
+      "heldItem": "cobblemon:assault_vest",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:lilligant",
+      "level": 32,
+      "ability": "chlorophyll",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 4,
+        "spa": 100,
+        "spd": 0,
+        "spe": 40
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "leafstorm",
+        "petaldance",
+        "sleeppowder",
+        "sunnyday"
+      ],
+      "heldItem": "cobblemon:heat_rock",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    }
+  ],
+  "displayName": "Leader Gardenia"
+}

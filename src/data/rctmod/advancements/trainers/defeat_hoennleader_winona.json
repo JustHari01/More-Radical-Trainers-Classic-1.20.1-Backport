@@ -1,0 +1,33 @@
+{
+  "parent": "rctmod:trainers/defeat_hoennleader_norman",
+  "display": {
+    "title": {
+      "text": "Feather Badge"
+    },
+    "description": {
+      "text": "Defeat Leader Winona"
+    },
+    "icon": {
+      "item": "cobblemon:poke_ball"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "first_defeat": {
+      "conditions": {
+        "trainer_ids": [
+          "hoennleader_winona"
+        ]
+      },
+      "trigger": "rctmod:defeat_count"
+    }
+  },
+  "requirements": [
+    [
+      "first_defeat"
+    ]
+  ]
+}

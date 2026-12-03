@@ -1,0 +1,6 @@
+/release/
+__pycache__/
+*.py[cod]
+*.jar
+*.log
+

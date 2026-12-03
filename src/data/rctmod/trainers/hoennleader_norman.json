@@ -1,0 +1,187 @@
+{
+  "name": "Leader Norman",
+  "identity": "Leader Norman",
+  "team": [
+    {
+      "species": "cobblemon:slaking",
+      "level": 50,
+      "ability": "truant",
+      "evs": {
+        "hp": 252,
+        "atk": 4,
+        "def": 0,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "earthquake",
+        "gigaimpact",
+        "nightslash",
+        "bulkup"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:grafaiai",
+      "level": 50,
+      "ability": "unburden",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "knockoff",
+        "doodle",
+        "poisonjab",
+        "acrobatics"
+      ],
+      "heldItem": "cobblemon:life_orb",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:maushold",
+      "level": 50,
+      "ability": "technician",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "populationbomb",
+        "tidyup",
+        "playrough",
+        "bulletseed"
+      ],
+      "heldItem": "cobblemon:loaded_dice",
+      "nature": "cobblemon:jolly",
+      "gender": "NONE"
+    },
+    {
+      "species": "cobblemon:obstagoon",
+      "level": 52,
+      "ability": "guts",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "facade",
+        "closecombat",
+        "knockoff",
+        "icepunch"
+      ],
+      "heldItem": "cobblemon:flame_orb",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:exploud",
+      "level": 48,
+      "ability": "soundproof",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 4,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "boomburst",
+        "fireblast",
+        "surf",
+        "focusblast"
+      ],
+      "heldItem": "cobblemon:choice_specs",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:blissey",
+      "level": 48,
+      "ability": "naturalcure",
+      "evs": {
+        "hp": 252,
+        "atk": 1,
+        "def": 4,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "healpulse",
+        "seismictoss",
+        "stealthrock",
+        "toxic"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    }
+  ],
+  "displayName": "Leader Norman"
+}

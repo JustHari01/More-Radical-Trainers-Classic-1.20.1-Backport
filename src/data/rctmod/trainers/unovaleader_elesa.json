@@ -1,0 +1,190 @@
+{
+  "name": "Elesa",
+  "identity": "Unova Leader Elesa",
+  "team": [
+    {
+      "species": "cobblemon:emolga",
+      "level": 46,
+      "ability": "motordrive",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 60,
+        "spa": 180,
+        "spd": 0,
+        "spe": 180
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "voltswitch",
+        "airslash",
+        "thunderbolt",
+        "roost"
+      ],
+      "heldItem": "cobblemon:life_orb",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:eelektross",
+      "level": 46,
+      "ability": "levitate",
+      "evs": {
+        "hp": 160,
+        "atk": 4,
+        "def": 0,
+        "spa": 0,
+        "spd": 160,
+        "spe": 80
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "thunderbolt",
+        "voltswitch",
+        "gigaimpact",
+        "knockoff"
+      ],
+      "heldItem": "cobblemon:assault_vest",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:zebstrika",
+      "level": 47,
+      "ability": "lightningrod",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 4,
+        "spa": 120,
+        "spd": 0,
+        "spe": 120
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "thunderbolt",
+        "voltswitch",
+        "wildcharge",
+        "overheat"
+      ],
+      "heldItem": "cobblemon:choice_specs",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:stunfisk",
+      "level": 46,
+      "ability": "static",
+      "evs": {
+        "hp": 200,
+        "atk": 0,
+        "def": 100,
+        "spa": 0,
+        "spd": 200,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 0,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "earthpower",
+        "stealthrock",
+        "discharge",
+        "thunderbolt"
+      ],
+      "heldItem": "cobblemon:rocky_helmet",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:raichu",
+      "level": 48,
+      "ability": "surgesurfer",
+      "evs": {
+        "hp": 0,
+        "atk": 40,
+        "def": 4,
+        "spa": 180,
+        "spd": 0,
+        "spe": 120
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "psychic",
+        "thunderbolt",
+        "focusblast",
+        "voltswitch"
+      ],
+      "aspects": [
+        "alolan"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:pawmot",
+      "level": 50,
+      "ability": "naturalcure",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 120
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "voltswitch",
+        "closecombat",
+        "icepunch",
+        "revivalblessing"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    }
+  ],
+  "displayName": "Elesa"
+}

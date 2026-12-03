@@ -1,0 +1,39 @@
+{
+  "upstream": {
+    "project": "More Radical Trainers: SV",
+    "author": "fyre520",
+    "version": "1.1",
+    "license": "MIT",
+    "source_page": "https://modrinth.com/mod/more-radical-trainers",
+    "archive_sha256": "444fa4ce49e821cf5428c4117e4625fbdefa75cfd27198f8152d13f4f672e236"
+  },
+  "target": {
+    "minecraft": "1.20.1",
+    "cobblemon": "1.5.2",
+    "radical_cobblemon_trainers": "0.12.1-beta"
+  },
+  "compatibility_conversion": {
+    "namespaced_species_nature_and_items": true,
+    "displayName_alias_for_legacy_RCT": true,
+    "regional_aspects_preserved": true,
+    "missing_gender": "deterministically selected from Cobblemon 1.5.2 maleRatio",
+    "missing_nature": "cobblemon:hardy, a neutral nature",
+    "removed_unsupported_fields": [
+      "ai",
+      "battleRules",
+      "bag",
+      "battleFormat"
+    ],
+    "cobblemon_jar_sha256": "b8d32ec082856360de09bceee6b82dcb6abac3569ed62a1a8c9c95f96db68591"
+  },
+  "content": {
+    "trainers": 24,
+    "pokemon": 144,
+    "advancements": 24,
+    "species": 138,
+    "held_items": 28,
+    "unique_moves": 189,
+    "inferred_gender_values": 142,
+    "inferred_nature_values": 95
+  }
+}

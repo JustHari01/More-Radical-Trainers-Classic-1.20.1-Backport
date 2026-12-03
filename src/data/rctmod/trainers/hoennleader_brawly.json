@@ -1,0 +1,187 @@
+{
+  "name": "Hoenn Leader Brawly",
+  "identity": "Leader Brawly",
+  "team": [
+    {
+      "species": "cobblemon:hariyama",
+      "level": 34,
+      "ability": "thickfat",
+      "evs": {
+        "hp": 100,
+        "atk": 60,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "closecombat",
+        "knockoff",
+        "vitalthrow",
+        "icepunch"
+      ],
+      "heldItem": "cobblemon:assault_vest",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:throh",
+      "level": 34,
+      "ability": "guts",
+      "evs": {
+        "hp": 100,
+        "atk": 4,
+        "def": 40,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "stormthrow",
+        "bulkup",
+        "circlethrow",
+        "fling"
+      ],
+      "heldItem": "cobblemon:flame_orb",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:grapploct",
+      "level": 31,
+      "ability": "technician",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 60
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "liquidation",
+        "closecombat",
+        "circlethrow",
+        "icepunch"
+      ],
+      "heldItem": "cobblemon:assault_vest",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:poliwrath",
+      "level": 34,
+      "ability": "waterabsorb",
+      "evs": {
+        "hp": 100,
+        "atk": 4,
+        "def": 60,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "closecombat",
+        "darkestlariat",
+        "circlethrow",
+        "bulkup"
+      ],
+      "heldItem": "cobblemon:rocky_helmet",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:machamp",
+      "level": 32,
+      "ability": "noguard",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 0,
+        "atk": 31,
+        "def": 0,
+        "spa": 31,
+        "spd": 0,
+        "spe": 0
+      },
+      "moveset": [
+        "closecombat",
+        "knockoff",
+        "protect",
+        "earthquake"
+      ],
+      "heldItem": "cobblemon:choice_band",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:pangoro",
+      "level": 32,
+      "ability": "ironfist",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 4,
+        "spa": 0,
+        "spd": 40,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "bulkup",
+        "stormthrow",
+        "darkestlariat",
+        "bulletpunch"
+      ],
+      "heldItem": "cobblemon:quick_claw",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    }
+  ],
+  "displayName": "Hoenn Leader Brawly"
+}

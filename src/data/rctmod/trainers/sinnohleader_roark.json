@@ -1,0 +1,190 @@
+{
+  "name": "Leader Roark",
+  "identity": "Leader Roark",
+  "team": [
+    {
+      "species": "cobblemon:golem",
+      "level": 28,
+      "ability": "galvanize",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 60
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "wildcharge",
+        "stoneedge",
+        "earthquake",
+        "explosion"
+      ],
+      "aspects": [
+        "alolan"
+      ],
+      "heldItem": "cobblemon:choice_band",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:pupitar",
+      "level": 28,
+      "ability": "shedskin",
+      "evs": {
+        "hp": 100,
+        "atk": 4,
+        "def": 0,
+        "spa": 0,
+        "spd": 60,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "sandstorm",
+        "rockslide",
+        "stealthrock",
+        "protect"
+      ],
+      "heldItem": "cobblemon:smooth_rock",
+      "nature": "cobblemon:careful",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:rampardos",
+      "level": 30,
+      "ability": "moldbreaker",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 40
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "headsmash",
+        "earthquake",
+        "protect",
+        "stealthrock"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:kleavor",
+      "level": 28,
+      "ability": "swarm",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 60
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "protect",
+        "stoneaxe",
+        "xscissor",
+        "closecombat"
+      ],
+      "heldItem": "cobblemon:hard_stone",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:gigalith",
+      "level": 26,
+      "ability": "sandforce",
+      "evs": {
+        "hp": 0,
+        "atk": 60,
+        "def": 4,
+        "spa": 0,
+        "spd": 40,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "stealthrock",
+        "sandstorm",
+        "protect",
+        "rockslide"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:rhyperior",
+      "ability": "solidrock",
+      "level": 27,
+      "evs": {
+        "hp": 100,
+        "atk": 4,
+        "def": 0,
+        "spa": 0,
+        "spd": 60,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "rockslide",
+        "stealthrock",
+        "protect",
+        "surf"
+      ],
+      "heldItem": "cobblemon:rocky_helmet",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    }
+  ],
+  "displayName": "Leader Roark"
+}

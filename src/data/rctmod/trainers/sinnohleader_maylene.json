@@ -1,0 +1,187 @@
+{
+  "name": "Leader Maylene",
+  "identity": "Leader Maylene",
+  "team": [
+    {
+      "species": "cobblemon:lucario",
+      "level": 48,
+      "ability": "justified",
+      "evs": {
+        "hp": 0,
+        "atk": 200,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 120
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "closecombat",
+        "meteormash",
+        "extremespeed",
+        "swordsdance"
+      ],
+      "heldItem": "cobblemon:life_orb",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:medicham",
+      "level": 46,
+      "ability": "purepower",
+      "evs": {
+        "hp": 0,
+        "atk": 120,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 120
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "closecombat",
+        "zenheadbutt",
+        "aurasphere",
+        "icepunch"
+      ],
+      "heldItem": "cobblemon:choice_band",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:annihilape",
+      "level": 46,
+      "ability": "vitalspirit",
+      "evs": {
+        "hp": 0,
+        "atk": 160,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 120
+      },
+      "ivs": {
+        "hp": 0,
+        "atk": 31,
+        "def": 0,
+        "spa": 31,
+        "spd": 0,
+        "spe": 31
+      },
+      "moveset": [
+        "closecombat",
+        "ragefist",
+        "earthquake",
+        "shadowclaw"
+      ],
+      "heldItem": "cobblemon:choice_scarf",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:toxicroak",
+      "level": 44,
+      "ability": "dryskin",
+      "evs": {
+        "hp": 40,
+        "atk": 60,
+        "def": 40,
+        "spa": 0,
+        "spd": 40,
+        "spe": 40
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "closecombat",
+        "bulletpunch",
+        "knockoff",
+        "suckerpunch"
+      ],
+      "heldItem": "cobblemon:life_orb",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:gallade",
+      "level": 46,
+      "ability": "justified",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 40,
+        "spa": 0,
+        "spd": 40,
+        "spe": 60
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "closecombat",
+        "psychocut",
+        "knockoff",
+        "swordsdance"
+      ],
+      "heldItem": "cobblemon:focus_sash",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:infernape",
+      "level": 46,
+      "ability": "blaze",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 4,
+        "spa": 120,
+        "spd": 0,
+        "spe": 120
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "bulkup",
+        "earthquake",
+        "machpunch",
+        "flareblitz"
+      ],
+      "heldItem": "cobblemon:choice_band",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    }
+  ],
+  "displayName": "Leader Maylene"
+}

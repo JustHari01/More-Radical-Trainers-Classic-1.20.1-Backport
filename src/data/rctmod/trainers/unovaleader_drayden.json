@@ -1,0 +1,187 @@
+{
+  "name": "Drayden",
+  "identity": "Unova Leader Drayden",
+  "team": [
+    {
+      "species": "cobblemon:haxorus",
+      "level": 70,
+      "ability": "moldbreaker",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "dragondance",
+        "closecombat",
+        "dragonclaw",
+        "earthquake"
+      ],
+      "heldItem": "cobblemon:choice_band",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:hydreigon",
+      "level": 71,
+      "ability": "levitate",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 4,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "dracometeor",
+        "darkpulse",
+        "fireblast",
+        "roost"
+      ],
+      "heldItem": "cobblemon:life_orb",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:salamence",
+      "level": 71,
+      "ability": "intimidate",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "dragondance",
+        "earthquake",
+        "dragonclaw",
+        "roost"
+      ],
+      "heldItem": "cobblemon:rocky_helmet",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:dragonite",
+      "level": 73,
+      "ability": "multiscale",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "dragondance",
+        "extremespeed",
+        "earthquake",
+        "firepunch"
+      ],
+      "heldItem": "cobblemon:weakness_policy",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:goodra",
+      "level": 72,
+      "ability": "sapsipper",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 4,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "dracometeor",
+        "flamethrower",
+        "sludgebomb",
+        "knockoff"
+      ],
+      "heldItem": "cobblemon:heavy_duty_boots",
+      "nature": "cobblemon:timid",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:gougingfire",
+      "level": 74,
+      "ability": "protosynthesis",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "dragondance",
+        "flareblitz",
+        "scaleshot",
+        "earthquake"
+      ],
+      "heldItem": "cobblemon:loaded_dice",
+      "nature": "cobblemon:jolly",
+      "gender": "NONE"
+    }
+  ],
+  "displayName": "Drayden"
+}

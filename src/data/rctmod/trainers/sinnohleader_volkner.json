@@ -1,0 +1,193 @@
+{
+  "name": "Leader Volkner",
+  "identity": "Leader Volkner",
+  "team": [
+    {
+      "species": "cobblemon:heliolisk",
+      "level": 68,
+      "ability": "solarpower",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "thunderbolt",
+        "voltswitch",
+        "hypervoice",
+        "solarbeam"
+      ],
+      "heldItem": "cobblemon:choice_specs",
+      "nature": "cobblemon:timid",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:electivire",
+      "level": 68,
+      "ability": "motordrive",
+      "evs": {
+        "hp": 0,
+        "atk": 4,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "thunderbolt",
+        "flamethrower",
+        "focusblast",
+        "earthquake"
+      ],
+      "heldItem": "cobblemon:life_orb",
+      "nature": "cobblemon:hasty",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:rotom",
+      "level": 68,
+      "ability": "levitate",
+      "evs": {
+        "hp": 248,
+        "atk": 0,
+        "def": 0,
+        "spa": 8,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "sunnyday",
+        "voltswitch",
+        "overheat",
+        "painsplit"
+      ],
+      "heldItem": "cobblemon:heavy_duty_boots",
+      "nature": "cobblemon:timid",
+      "aspects": [
+        "heat"
+      ],
+      "gender": "NONE"
+    },
+    {
+      "species": "cobblemon:luxray",
+      "level": 68,
+      "ability": "guts",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "facade",
+        "wildcharge",
+        "superpower",
+        "firefang"
+      ],
+      "heldItem": "cobblemon:flame_orb",
+      "nature": "cobblemon:adamant",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:ragingbolt",
+      "level": 72,
+      "ability": "protosynthesis",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 20,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "calmmind",
+        "sunnyday",
+        "dracometeor",
+        "thunderclap"
+      ],
+      "heldItem": "cobblemon:life_orb",
+      "nature": "cobblemon:timid",
+      "gender": "NONE"
+    },
+    {
+      "species": "cobblemon:electrode",
+      "level": 70,
+      "ability": "static",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 20,
+        "spa": 252,
+        "spd": 0,
+        "spe": 236
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "thunderbolt",
+        "voltswitch",
+        "leechseed",
+        "solarbeam"
+      ],
+      "aspects": [
+        "hisuian"
+      ],
+      "heldItem": "cobblemon:heavy_duty_boots",
+      "nature": "cobblemon:modest",
+      "gender": "NONE"
+    }
+  ],
+  "displayName": "Leader Volkner"
+}

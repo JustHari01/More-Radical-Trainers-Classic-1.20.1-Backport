@@ -1,0 +1,187 @@
+{
+  "name": "Lenora",
+  "identity": "Unova Leader Lenora",
+  "team": [
+    {
+      "species": "cobblemon:watchog",
+      "level": 36,
+      "ability": "analytic",
+      "evs": {
+        "hp": 0,
+        "atk": 160,
+        "def": 4,
+        "spa": 0,
+        "spd": 40,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 0
+      },
+      "moveset": [
+        "return",
+        "swordsdance",
+        "zenheadbutt",
+        "revenge"
+      ],
+      "heldItem": "cobblemon:iron_ball",
+      "nature": "cobblemon:brave",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:stoutland",
+      "level": 36,
+      "ability": "intimidate",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 60
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "return",
+        "wildcharge",
+        "crunch",
+        "superpower"
+      ],
+      "heldItem": "cobblemon:choice_band",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:audino",
+      "level": 34,
+      "ability": "regenerator",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 0,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "wish",
+        "protect",
+        "healpulse",
+        "dazzlinggleam"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:braviary",
+      "level": 38,
+      "ability": "sheerforce",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 60
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "bravebird",
+        "ironhead",
+        "roost",
+        "crushclaw"
+      ],
+      "heldItem": "cobblemon:life_orb",
+      "nature": "cobblemon:jolly",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:sawsbuck",
+      "level": 34,
+      "ability": "serenegrace",
+      "evs": {
+        "hp": 0,
+        "atk": 100,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 60
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "bodyslam",
+        "jumpkick",
+        "naturepower",
+        "zenheadbutt"
+      ],
+      "heldItem": "cobblemon:expert_belt",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:cinccino",
+      "level": 34,
+      "ability": "skilllink",
+      "evs": {
+        "hp": 0,
+        "atk": 60,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 40
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "tailslap",
+        "rockblast",
+        "bulletseed",
+        "uturn"
+      ],
+      "heldItem": "cobblemon:loaded_dice",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    }
+  ],
+  "displayName": "Lenora"
+}

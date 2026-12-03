@@ -1,0 +1,33 @@
+{
+  "parent": "rctmod:trainers/defeat_hoennleader_brawly",
+  "display": {
+    "title": {
+      "text": "Dynamo Badge"
+    },
+    "description": {
+      "text": "Defeat Leader Wattson"
+    },
+    "icon": {
+      "item": "cobblemon:poke_ball"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "first_defeat": {
+      "conditions": {
+        "trainer_ids": [
+          "hoennleader_wattson"
+        ]
+      },
+      "trigger": "rctmod:defeat_count"
+    }
+  },
+  "requirements": [
+    [
+      "first_defeat"
+    ]
+  ]
+}

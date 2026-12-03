@@ -1,0 +1,193 @@
+{
+  "name": "Brycen",
+  "identity": "Unova Leader Brycen",
+  "team": [
+    {
+      "species": "cobblemon:cryogonal",
+      "level": 64,
+      "ability": "levitate",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 4,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "rapidspin",
+        "freezedry",
+        "recover",
+        "haze"
+      ],
+      "heldItem": "cobblemon:heavy_duty_boots",
+      "nature": "cobblemon:timid",
+      "gender": "NONE"
+    },
+    {
+      "species": "cobblemon:sandslash",
+      "level": 66,
+      "ability": "slushrush",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 204,
+        "spe": 52
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "rapidspin",
+        "tripleaxel",
+        "knockoff",
+        "spikes"
+      ],
+      "aspects": [
+        "alolan"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "nature": "cobblemon:careful",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:beartic",
+      "level": 66,
+      "ability": "swiftswim",
+      "evs": {
+        "hp": 132,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "bulkup",
+        "substitute",
+        "iciclecrash",
+        "lowkick"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "nature": "cobblemon:adamant",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:vanilluxe",
+      "level": 64,
+      "ability": "weakarmor",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "icebeam",
+        "freezedry",
+        "protect",
+        "flashcannon"
+      ],
+      "heldItem": "cobblemon:choice_specs",
+      "nature": "cobblemon:timid",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:ninetales",
+      "level": 64,
+      "ability": "snowwarning",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "auroraveil",
+        "encore",
+        "freezedry",
+        "moonblast"
+      ],
+      "aspects": [
+        "alolan"
+      ],
+      "heldItem": "cobblemon:light_clay",
+      "nature": "cobblemon:timid",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:baxcalibur",
+      "level": 68,
+      "ability": "thermalexchange",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "iciclespear",
+        "glaiverush",
+        "earthquake",
+        "dragondance"
+      ],
+      "heldItem": "cobblemon:loaded_dice",
+      "nature": "cobblemon:adamant",
+      "gender": "FEMALE"
+    }
+  ],
+  "displayName": "Brycen"
+}

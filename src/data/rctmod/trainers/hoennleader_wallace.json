@@ -1,0 +1,187 @@
+{
+  "name": "Leader Wallace",
+  "identity": "Leader Wallace",
+  "team": [
+    {
+      "species": "cobblemon:milotic",
+      "level": 68,
+      "ability": "competitive",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 4,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "scald",
+        "recover",
+        "icebeam",
+        "toxic"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "gender": "FEMALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:pelipper",
+      "level": 66,
+      "ability": "drizzle",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 4,
+        "spd": 252,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "scald",
+        "hurricane",
+        "uturn",
+        "roost"
+      ],
+      "heldItem": "cobblemon:damp_rock",
+      "gender": "MALE",
+      "nature": "cobblemon:hardy"
+    },
+    {
+      "species": "cobblemon:barraskewda",
+      "level": 68,
+      "ability": "swiftswim",
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "liquidation",
+        "flipturn",
+        "closecombat",
+        "psychicfangs"
+      ],
+      "heldItem": "cobblemon:choice_band",
+      "nature": "cobblemon:jolly",
+      "gender": "FEMALE"
+    },
+    {
+      "species": "cobblemon:kingdra",
+      "level": 68,
+      "ability": "swiftswim",
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "weatherball",
+        "dracometeor",
+        "flipturn",
+        "hydropump"
+      ],
+      "heldItem": "cobblemon:choice_specs",
+      "nature": "cobblemon:modest",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:swampert",
+      "level": 66,
+      "ability": "torrent",
+      "evs": {
+        "hp": 240,
+        "atk": 0,
+        "def": 16,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "earthquake",
+        "stealthrock",
+        "roar",
+        "flipturn"
+      ],
+      "heldItem": "cobblemon:leftovers",
+      "nature": "cobblemon:sassy",
+      "gender": "MALE"
+    },
+    {
+      "species": "cobblemon:walkingwake",
+      "level": 70,
+      "ability": "protosynthesis",
+      "evs": {
+        "hp": 12,
+        "atk": 0,
+        "def": 0,
+        "spa": 244,
+        "spd": 0,
+        "spe": 252
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "moveset": [
+        "dracometeor",
+        "hydropump",
+        "scald",
+        "flamethrower"
+      ],
+      "heldItem": "cobblemon:choice_specs",
+      "nature": "cobblemon:timid",
+      "gender": "NONE"
+    }
+  ],
+  "displayName": "Leader Wallace"
+}
