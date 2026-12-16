@@ -4,7 +4,7 @@
   "team": [
     {
       "species": "cobblemon:watchog",
-      "level": 36,
+      "level": 30,
       "ability": "analytic",
       "evs": {
         "hp": 0,
@@ -34,7 +34,7 @@
     },
     {
       "species": "cobblemon:stoutland",
-      "level": 36,
+      "level": 30,
       "ability": "intimidate",
       "evs": {
         "hp": 0,
@@ -64,7 +64,7 @@
     },
     {
       "species": "cobblemon:audino",
-      "level": 34,
+      "level": 30,
       "ability": "regenerator",
       "evs": {
         "hp": 252,
@@ -94,7 +94,7 @@
     },
     {
       "species": "cobblemon:braviary",
-      "level": 38,
+      "level": 30,
       "ability": "sheerforce",
       "evs": {
         "hp": 0,
@@ -124,7 +124,7 @@
     },
     {
       "species": "cobblemon:sawsbuck",
-      "level": 34,
+      "level": 30,
       "ability": "serenegrace",
       "evs": {
         "hp": 0,
@@ -154,7 +154,7 @@
     },
     {
       "species": "cobblemon:cinccino",
-      "level": 34,
+      "level": 30,
       "ability": "skilllink",
       "evs": {
         "hp": 0,

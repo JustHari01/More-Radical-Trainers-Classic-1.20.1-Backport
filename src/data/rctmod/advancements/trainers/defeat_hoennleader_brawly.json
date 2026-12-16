@@ -8,7 +8,7 @@
       "text": "Defeat Leader Brawly"
     },
     "icon": {
-      "item": "cobblemon:poke_ball"
+      "item": "minecraft:iron_ingot"
     },
     "announce_to_chat": true,
     "show_toast": true,

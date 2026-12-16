@@ -125,7 +125,7 @@
     {
       "species": "cobblemon:machamp",
       "level": 32,
-      "ability": "noguard",
+      "ability": "guts",
       "evs": {
         "hp": 0,
         "atk": 252,
@@ -148,7 +148,7 @@
         "protect",
         "earthquake"
       ],
-      "heldItem": "cobblemon:choice_band",
+      "heldItem": "cobblemon:flame_orb",
       "gender": "FEMALE",
       "nature": "cobblemon:hardy"
     },

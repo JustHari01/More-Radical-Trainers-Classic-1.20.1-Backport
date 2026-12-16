@@ -8,13 +8,44 @@ import zipfile
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_URL = "https://cdn.modrinth.com/data/kXl4B00S/versions/jr0yxOx8/MoreRadicalTrainers1.1.zip"
+SOURCE_URL = "https://cdn.modrinth.com/data/kXl4B00S/versions/XrPHePfS/MoreRadicalTrainers1.8.1.zip"
 COBBLEMON_URL = "https://cdn.modrinth.com/data/MdwFAVRL/versions/EVozVxCq/Cobblemon-fabric-1.5.2%2B1.20.1.jar"
-SOURCE_ARCHIVE = ROOT / "upstream" / "MoreRadicalTrainers1.1.zip"
-SOURCE_VERSION = "1.1"
+SOURCE_ARCHIVE = ROOT / "upstream" / "MoreRadicalTrainers1.8.1.zip"
+SCOPE_ARCHIVE = ROOT / "upstream" / "MoreRadicalTrainers1.1.zip"
+SOURCE_VERSION = "1.8.1"
 MOD_ID = "rctmod"
 NEUTRAL_NATURE = "hardy"
 UNSUPPORTED_OLD_API_FIELDS = ("ai", "battleRules", "bag", "battleFormat")
+MOVE_COMPATIBILITY = {"thunderclap": "thunderbolt"}
+ASPECT_COMPATIBILITY = {"mow_form": "mow"}
+BADGE_ICON_COMPATIBILITY = {
+    "knuckle_badge": "minecraft:iron_ingot",
+    "heat_badge": "minecraft:blaze_powder",
+    "mind_badge": "minecraft:amethyst_shard",
+    "balance_badge": "minecraft:gold_ingot",
+    "stone_badge": "minecraft:cobblestone",
+    "rain_badge": "minecraft:water_bucket",
+    "dynamo_badge": "minecraft:redstone",
+    "feather_badge": "minecraft:feather",
+    "mine_badge": "minecraft:iron_pickaxe",
+    "icicle_badge": "minecraft:packed_ice",
+    "fen_badge": "minecraft:lily_pad",
+    "relic_badge": "minecraft:amethyst_shard",
+    "forest_badge": "minecraft:oak_sapling",
+    "cobble_badge": "minecraft:stone",
+    "coal_badge": "minecraft:coal",
+    "beacon_badge": "minecraft:beacon",
+    "freeze_badge": "minecraft:blue_ice",
+    "insect_badge": "minecraft:honeycomb",
+    "basic_badge": "minecraft:map",
+    "trio_badge": "minecraft:grass_block",
+    "quake_badge": "minecraft:sand",
+    "legend_badge": "minecraft:dragon_breath",
+    "bolt_badge": "minecraft:lightning_rod",
+    "cascade_badge": "minecraft:water_bucket",
+    "soul_badge": "minecraft:ghast_tear",
+    "jet_badge": "minecraft:elytra",
+}
 
 def download(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": "MoreRadicalTrainers-Backport/1.0"})
@@ -63,24 +94,48 @@ def load_species_catalog(jar_data: bytes) -> tuple[dict[str, dict], dict[str, fl
         locale = json.loads(jar.read("assets/cobblemon/lang/en_us.json"))
     return catalog, ratios, locale
 
+def selected_scope_names(scope_data: bytes, prefix: str) -> set[str]:
+    with zipfile.ZipFile(io.BytesIO(scope_data)) as archive:
+        return {
+            PurePosixPath(entry.filename).name
+            for entry in archive.infolist()
+            if entry.filename.startswith(prefix) and entry.filename.endswith(".json")
+        }
+
 def write_json(path: Path, data: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+def species_ability_ids(record: dict) -> set[str]:
+    values = list(record.get("abilities", []))
+    for form in record.get("forms", []) or []:
+        values.extend(form.get("abilities", []))
+    return {str(value).lower().removeprefix("h:") for value in values if isinstance(value, str)}
+
+def species_aspect_ids(record: dict) -> set[str]:
+    values = list(record.get("aspects", []))
+    for form in record.get("forms", []) or []:
+        values.extend(form.get("aspects", []))
+    return {str(value).lower() for value in values if isinstance(value, str)}
 
 def convert() -> None:
     source_data = load_source_bytes()
+    scope_data = SCOPE_ARCHIVE.read_bytes()
     cobblemon_data = download(COBBLEMON_URL)
     catalog, ratios, locale = load_species_catalog(cobblemon_data)
     src = zipfile.ZipFile(io.BytesIO(source_data))
+    target_trainer_names = selected_scope_names(scope_data, f"data/{MOD_ID}/trainers/")
+    target_advancement_names = selected_scope_names(scope_data, f"data/{MOD_ID}/advancement/")
 
     team_paths = sorted(
         entry.filename for entry in src.infolist()
         if entry.filename.startswith(f"data/{MOD_ID}/trainers/")
         and entry.filename.endswith(".json")
         and len(PurePosixPath(entry.filename).parts) == 4
+        and PurePosixPath(entry.filename).name in target_trainer_names
     )
     if len(team_paths) != 24:
-        raise RuntimeError(f"Expected 24 trainer teams from upstream 1.1, found {len(team_paths)}")
+        raise RuntimeError(f"Expected the 24 established Classic Leaders trainer IDs in upstream {SOURCE_VERSION}, found {len(team_paths)}")
 
     out = ROOT / "src"
     for old in out.rglob("*.json"):
@@ -119,6 +174,17 @@ def convert() -> None:
                 raise RuntimeError(f"Species absent from Cobblemon 1.5.2: {original_species}")
             pokemon["species"] = namespace(pokemon["species"])
             pokemon["ability"] = str(pokemon["ability"]).lower()
+            if pokemon["ability"] not in species_ability_ids(catalog[original_species]):
+                raise RuntimeError(f"Ability {pokemon['ability']} is not supported for {original_species} in Cobblemon 1.5.2")
+
+            converted_moves = []
+            for move in pokemon.get("moveset", []):
+                move_id = str(move).split(":")[-1].lower()
+                converted_move = MOVE_COMPATIBILITY.get(move_id, move_id)
+                if f"cobblemon.move.{converted_move}" not in locale:
+                    raise RuntimeError(f"Move {move_id} has no Cobblemon 1.5.2 move entry")
+                converted_moves.append(converted_move)
+            pokemon["moveset"] = converted_moves
 
             if not pokemon.get("gender"):
                 if original_species not in ratios:
@@ -140,7 +206,10 @@ def convert() -> None:
             if pokemon.get("aspects") is not None:
                 if not isinstance(pokemon["aspects"], list):
                     raise RuntimeError(f"Expected aspects array in {trainer_id} slot {slot + 1}")
-                pokemon["aspects"] = [str(aspect) for aspect in pokemon["aspects"]]
+                pokemon["aspects"] = [ASPECT_COMPATIBILITY.get(str(aspect).lower(), str(aspect).lower()) for aspect in pokemon["aspects"]]
+                unknown_aspects = set(pokemon["aspects"]) - species_aspect_ids(catalog[original_species])
+                if unknown_aspects:
+                    raise RuntimeError(f"Unknown Cobblemon aspects for {original_species}: {sorted(unknown_aspects)}")
 
             required = {"species", "gender", "level", "nature", "ability", "moveset", "ivs", "evs"}
             missing = required.difference(pokemon)
@@ -159,9 +228,10 @@ def convert() -> None:
         entry.filename for entry in src.infolist()
         if entry.filename.startswith(f"data/{MOD_ID}/advancement/")
         and entry.filename.endswith(".json")
+        and PurePosixPath(entry.filename).name in target_advancement_names
     )
     if len(advancement_paths) != 24:
-        raise RuntimeError(f"Expected 24 upstream advancements, found {len(advancement_paths)}")
+        raise RuntimeError(f"Expected the 24 established Classic Leaders advancements in upstream {SOURCE_VERSION}, found {len(advancement_paths)}")
 
     for entry_name in advancement_paths:
         entry = PurePosixPath(entry_name)
@@ -172,6 +242,12 @@ def convert() -> None:
             icon["item"] = icon.pop("id")
         if "item" not in icon:
             raise RuntimeError(f"Advancement icon missing 1.20.1 item field in {entry_name}")
+        icon_item = str(icon["item"])
+        if icon_item.startswith("cobblemonpokemonbadges:"):
+            badge_id = icon_item.split(":", 1)[1]
+            if badge_id not in BADGE_ICON_COMPATIBILITY:
+                raise RuntimeError(f"No legacy advancement icon mapping for {icon_item}")
+            icon["item"] = BADGE_ICON_COMPATIBILITY[badge_id]
         write_json(out / out_name, data)
 
     if total_pokemon != 144:
@@ -217,6 +293,13 @@ def convert() -> None:
             "source_page": "https://modrinth.com/mod/more-radical-trainers",
             "archive_sha256": sha256(source_data)
         },
+        "scope_reference": {
+            "project": "More Radical Trainers: SV",
+            "author": "fyre520",
+            "version": "1.1",
+            "archive_sha256": sha256(scope_data),
+            "purpose": "Preserves the existing 24-trainer Classic Leaders project scope"
+        },
         "target": {
             "minecraft": "1.20.1",
             "cobblemon": "1.5.2",
@@ -226,6 +309,9 @@ def convert() -> None:
             "namespaced_species_nature_and_items": True,
             "displayName_alias_for_legacy_RCT": True,
             "regional_aspects_preserved": True,
+            "move_substitutions": MOVE_COMPATIBILITY,
+            "aspect_substitutions": ASPECT_COMPATIBILITY,
+            "badge_advancement_icon_substitutions": BADGE_ICON_COMPATIBILITY,
             "missing_gender": "deterministically selected from Cobblemon 1.5.2 maleRatio",
             "missing_nature": "cobblemon:hardy, a neutral nature",
             "removed_unsupported_fields": list(UNSUPPORTED_OLD_API_FIELDS),
@@ -244,7 +330,7 @@ def convert() -> None:
     }
     write_json(ROOT / "build-manifest.json", manifest)
 
-    release = ROOT / "release" / "More-Radical-Trainers-Classic-Leaders-1.20.1.zip"
+    release = ROOT / "release" / "MoreRadicalTrainers-ClassicLeaders-1.8.1-1.20.1-r2.zip"
     release.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(release, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
         for path in sorted(out.rglob("*")):

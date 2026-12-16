@@ -1,1 +1,1 @@
-Adds 24 Hoenn, Sinnoh, and Unova Gym Leader trainers to Radical Cobblemon Trainers on Minecraft 1.20.1.
+Backports the same 24 Hoenn, Sinnoh, and Unova Gym Leader trainers from More Radical Trainers: SV v1.8.1 to Minecraft 1.20.1; includes 144 Pokémon and 24 defeat advancements. Legacy trainer API settings it cannot represent remain omitted.

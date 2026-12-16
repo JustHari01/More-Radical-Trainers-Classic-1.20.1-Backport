@@ -4,7 +4,7 @@
   "team": [
     {
       "species": "cobblemon:scolipede",
-      "level": 40,
+      "level": 38,
       "ability": "speedboost",
       "evs": {
         "hp": 0,
@@ -34,7 +34,7 @@
     },
     {
       "species": "cobblemon:galvantula",
-      "level": 44,
+      "level": 38,
       "ability": "compoundeyes",
       "evs": {
         "hp": 40,
@@ -64,7 +64,7 @@
     },
     {
       "species": "cobblemon:leavanny",
-      "level": 40,
+      "level": 38,
       "ability": "chlorophyll",
       "evs": {
         "hp": 0,
@@ -94,7 +94,7 @@
     },
     {
       "species": "cobblemon:ribombee",
-      "level": 42,
+      "level": 38,
       "ability": "honeygather",
       "evs": {
         "hp": 60,
@@ -124,7 +124,7 @@
     },
     {
       "species": "cobblemon:frosmoth",
-      "level": 42,
+      "level": 38,
       "ability": "icescales",
       "evs": {
         "hp": 60,
@@ -154,7 +154,7 @@
     },
     {
       "species": "cobblemon:vivillon",
-      "level": 44,
+      "level": 38,
       "ability": "compoundeyes",
       "evs": {
         "hp": 0,

@@ -8,7 +8,7 @@
       "text": "Defeat Leader Roxanne"
     },
     "icon": {
-      "item": "cobblemon:poke_ball"
+      "item": "minecraft:cobblestone"
     },
     "announce_to_chat": true,
     "show_toast": true,

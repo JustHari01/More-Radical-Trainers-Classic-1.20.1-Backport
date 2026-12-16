@@ -8,7 +8,7 @@
       "text": "Defeat Leader Wattson"
     },
     "icon": {
-      "item": "cobblemon:poke_ball"
+      "item": "minecraft:redstone"
     },
     "announce_to_chat": true,
     "show_toast": true,

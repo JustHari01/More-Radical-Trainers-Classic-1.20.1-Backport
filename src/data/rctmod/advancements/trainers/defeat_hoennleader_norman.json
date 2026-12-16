@@ -8,7 +8,7 @@
       "text": "Defeat Leader Norman"
     },
     "icon": {
-      "item": "cobblemon:poke_ball"
+      "item": "minecraft:gold_ingot"
     },
     "announce_to_chat": true,
     "show_toast": true,

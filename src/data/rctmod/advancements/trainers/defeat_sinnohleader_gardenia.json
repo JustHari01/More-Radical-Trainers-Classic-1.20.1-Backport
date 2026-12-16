@@ -8,7 +8,7 @@
       "text": "Defeat Leader Gardenia"
     },
     "icon": {
-      "item": "cobblemon:poke_ball"
+      "item": "minecraft:oak_sapling"
     },
     "announce_to_chat": true,
     "show_toast": true,

@@ -2,10 +2,17 @@
   "upstream": {
     "project": "More Radical Trainers: SV",
     "author": "fyre520",
-    "version": "1.1",
+    "version": "1.8.1",
     "license": "MIT",
     "source_page": "https://modrinth.com/mod/more-radical-trainers",
-    "archive_sha256": "444fa4ce49e821cf5428c4117e4625fbdefa75cfd27198f8152d13f4f672e236"
+    "archive_sha256": "791bbbbca09dd85d1060491e831225cefbac5ccbb30a303421508f942b3602a7"
+  },
+  "scope_reference": {
+    "project": "More Radical Trainers: SV",
+    "author": "fyre520",
+    "version": "1.1",
+    "archive_sha256": "444fa4ce49e821cf5428c4117e4625fbdefa75cfd27198f8152d13f4f672e236",
+    "purpose": "Preserves the existing 24-trainer Classic Leaders project scope"
   },
   "target": {
     "minecraft": "1.20.1",
@@ -16,6 +23,40 @@
     "namespaced_species_nature_and_items": true,
     "displayName_alias_for_legacy_RCT": true,
     "regional_aspects_preserved": true,
+    "move_substitutions": {
+      "thunderclap": "thunderbolt"
+    },
+    "aspect_substitutions": {
+      "mow_form": "mow"
+    },
+    "badge_advancement_icon_substitutions": {
+      "knuckle_badge": "minecraft:iron_ingot",
+      "heat_badge": "minecraft:blaze_powder",
+      "mind_badge": "minecraft:amethyst_shard",
+      "balance_badge": "minecraft:gold_ingot",
+      "stone_badge": "minecraft:cobblestone",
+      "rain_badge": "minecraft:water_bucket",
+      "dynamo_badge": "minecraft:redstone",
+      "feather_badge": "minecraft:feather",
+      "mine_badge": "minecraft:iron_pickaxe",
+      "icicle_badge": "minecraft:packed_ice",
+      "fen_badge": "minecraft:lily_pad",
+      "relic_badge": "minecraft:amethyst_shard",
+      "forest_badge": "minecraft:oak_sapling",
+      "cobble_badge": "minecraft:stone",
+      "coal_badge": "minecraft:coal",
+      "beacon_badge": "minecraft:beacon",
+      "freeze_badge": "minecraft:blue_ice",
+      "insect_badge": "minecraft:honeycomb",
+      "basic_badge": "minecraft:map",
+      "trio_badge": "minecraft:grass_block",
+      "quake_badge": "minecraft:sand",
+      "legend_badge": "minecraft:dragon_breath",
+      "bolt_badge": "minecraft:lightning_rod",
+      "cascade_badge": "minecraft:water_bucket",
+      "soul_badge": "minecraft:ghast_tear",
+      "jet_badge": "minecraft:elytra"
+    },
     "missing_gender": "deterministically selected from Cobblemon 1.5.2 maleRatio",
     "missing_nature": "cobblemon:hardy, a neutral nature",
     "removed_unsupported_fields": [
@@ -30,10 +71,10 @@
     "trainers": 24,
     "pokemon": 144,
     "advancements": 24,
-    "species": 138,
-    "held_items": 28,
-    "unique_moves": 189,
-    "inferred_gender_values": 142,
-    "inferred_nature_values": 95
+    "species": 137,
+    "held_items": 29,
+    "unique_moves": 199,
+    "inferred_gender_values": 136,
+    "inferred_nature_values": 92
   }
 }

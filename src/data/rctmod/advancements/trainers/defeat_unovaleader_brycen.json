@@ -8,7 +8,7 @@
       "text": "Defeat Leader Brycen"
     },
     "icon": {
-      "item": "cobblemon:poke_ball"
+      "item": "minecraft:blue_ice"
     },
     "announce_to_chat": true,
     "show_toast": true,

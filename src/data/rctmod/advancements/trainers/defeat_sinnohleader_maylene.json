@@ -8,7 +8,7 @@
       "text": "Defeat Leader Maylene"
     },
     "icon": {
-      "item": "cobblemon:poke_ball"
+      "item": "minecraft:stone"
     },
     "announce_to_chat": true,
     "show_toast": true,

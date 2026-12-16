@@ -8,7 +8,7 @@
       "text": "Defeat Leader Drayden"
     },
     "icon": {
-      "item": "cobblemon:poke_ball"
+      "item": "minecraft:dragon_breath"
     },
     "announce_to_chat": true,
     "show_toast": true,

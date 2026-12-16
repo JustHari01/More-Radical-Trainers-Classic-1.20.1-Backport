@@ -1,187 +1,160 @@
 {
-  "name": "Cilan",
-  "identity": "Unova Leader Cilan",
+  "name": "Gym Leader Cilan",
   "team": [
     {
       "species": "cobblemon:simisage",
-      "level": 30,
-      "ability": "overgrow",
-      "evs": {
-        "hp": 0,
-        "atk": 20,
-        "def": 0,
-        "spa": 40,
-        "spd": 0,
-        "spe": 60
-      },
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
+      "gender": "MALE",
+      "level": 25,
+      "nature": "cobblemon:jolly",
+      "ability": "gluttony",
       "moveset": [
-        "acrobatics",
-        "round",
-        "nastyplot",
-        "energyball"
+        "seedbomb",
+        "bite",
+        "furyswipes",
+        "acrobatics"
       ],
-      "heldItem": "cobblemon:leftovers",
-      "nature": "cobblemon:hasty",
-      "gender": "MALE"
-    },
-    {
-      "species": "cobblemon:simisear",
-      "level": 30,
-      "ability": "blaze",
-      "evs": {
-        "hp": 0,
-        "atk": 20,
-        "def": 0,
-        "spa": 60,
-        "spd": 0,
-        "spe": 100
-      },
       "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
+        "hp": 25,
+        "atk": 27,
+        "def": 24,
+        "spa": 23,
+        "spd": 24,
+        "spe": 26
       },
-      "moveset": [
-        "acrobatics",
-        "round",
-        "nastyplot",
-        "flamethrower"
-      ],
-      "heldItem": "cobblemon:leftovers",
-      "nature": "cobblemon:hasty",
-      "gender": "MALE"
-    },
-    {
-      "species": "cobblemon:simipour",
-      "level": 30,
-      "ability": "torrent",
       "evs": {
-        "hp": 0,
-        "atk": 20,
-        "def": 0,
-        "spa": 100,
-        "spd": 0,
-        "spe": 60
+        "atk": 84,
+        "spe": 84
       },
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "moveset": [
-        "acrobatics",
-        "round",
-        "nastyplot",
-        "waterpulse"
-      ],
-      "heldItem": "cobblemon:leftovers",
-      "nature": "cobblemon:hasty",
-      "gender": "MALE"
-    },
-    {
-      "species": "cobblemon:scovillain",
-      "level": 32,
-      "ability": "chlorophyll",
-      "evs": {
-        "hp": 0,
-        "atk": 0,
-        "def": 4,
-        "spa": 100,
-        "spd": 0,
-        "spe": 60
-      },
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "moveset": [
-        "fireblast",
-        "solarbeam",
-        "leechseed",
-        "sunnyday"
-      ],
-      "heldItem": "cobblemon:leftovers",
-      "gender": "FEMALE",
-      "nature": "cobblemon:hardy"
+      "heldItem": "cobblemon:sitrus_berry"
     },
     {
       "species": "cobblemon:sinistcha",
-      "level": 32,
+      "gender": "GENDERLESS",
+      "level": 23,
+      "nature": "cobblemon:modest",
       "ability": "hospitality",
-      "evs": {
-        "hp": 100,
-        "atk": 0,
-        "def": 4,
-        "spa": 0,
-        "spd": 60,
-        "spe": 0
-      },
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
       "moveset": [
+        "megadrain",
         "shadowball",
-        "matchagotcha",
-        "calmmind",
-        "hex"
+        "teatime",
+        "aromaticmist"
       ],
-      "heldItem": "cobblemon:leftovers",
-      "gender": "NONE",
-      "nature": "cobblemon:hardy"
+      "ivs": {
+        "hp": 24,
+        "atk": 20,
+        "def": 23,
+        "spa": 27,
+        "spd": 25,
+        "spe": 22
+      },
+      "evs": {
+        "spa": 76,
+        "spd": 36
+      }
     },
     {
-      "species": "cobblemon:tatsugiri",
-      "level": 32,
-      "ability": "stormdrain",
-      "evs": {
-        "hp": 0,
-        "atk": 0,
-        "def": 4,
-        "spa": 100,
-        "spd": 0,
-        "spe": 60
-      },
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
+      "species": "cobblemon:tsareena",
+      "gender": "FEMALE",
+      "level": 23,
+      "nature": "cobblemon:adamant",
+      "ability": "queenlymajesty",
       "moveset": [
-        "dracometeor",
-        "surf",
-        "substitute",
-        "protect"
+        "powerwhip",
+        "stomp",
+        "playnice",
+        "attract"
       ],
-      "heldItem": "cobblemon:life_orb",
+      "ivs": {
+        "hp": 24,
+        "atk": 27,
+        "def": 24,
+        "spa": 21,
+        "spd": 24,
+        "spe": 23
+      },
+      "evs": {
+        "atk": 76,
+        "spd": 36
+      }
+    },
+    {
+      "species": "cobblemon:appletun",
       "gender": "MALE",
-      "nature": "cobblemon:hardy"
+      "level": 22,
+      "nature": "cobblemon:modest",
+      "ability": "thickfat",
+      "moveset": [
+        "energyball",
+        "dragonbreath",
+        "appleacid",
+        "sweetscent"
+      ],
+      "ivs": {
+        "hp": 25,
+        "atk": 21,
+        "def": 24,
+        "spa": 26,
+        "spd": 26,
+        "spe": 20
+      },
+      "evs": {
+        "hp": 56,
+        "spa": 56
+      }
+    },
+    {
+      "species": "cobblemon:rillaboom",
+      "gender": "MALE",
+      "level": 24,
+      "nature": "cobblemon:adamant",
+      "ability": "grassysurge",
+      "moveset": [
+        "drumbeating",
+        "knockoff",
+        "grassyglide",
+        "acrobatics"
+      ],
+      "ivs": {
+        "hp": 25,
+        "atk": 27,
+        "def": 24,
+        "spa": 22,
+        "spd": 24,
+        "spe": 23
+      },
+      "evs": {
+        "atk": 84,
+        "hp": 28
+      }
+    },
+    {
+      "species": "cobblemon:rotom",
+      "gender": "GENDERLESS",
+      "level": 25,
+      "nature": "cobblemon:modest",
+      "ability": "levitate",
+      "moveset": [
+        "leafstorm",
+        "thunderbolt",
+        "shadowball",
+        "thunderwave"
+      ],
+      "ivs": {
+        "hp": 25,
+        "atk": 21,
+        "def": 24,
+        "spa": 28,
+        "spd": 24,
+        "spe": 25
+      },
+      "evs": {
+        "spa": 84,
+        "spe": 56
+      },
+      "aspects": [
+        "mow"
+      ]
     }
   ],
-  "displayName": "Cilan"
+  "displayName": "Gym Leader Cilan"
 }
